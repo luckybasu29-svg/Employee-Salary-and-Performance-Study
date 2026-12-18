@@ -1,32 +1,58 @@
 
-# 👋 Hello, I'm Lucky Basu!
+# 📊 Employee Performance Data Analysis
 
-Welcome to my GitHub profile! 
+## 📌 Project Overview
+This project focuses on analyzing employee data using Python, Pandas, NumPy, Matplotlib, and Seaborn. The main objective is to understand employee salaries, performance scores, age groups, education levels, and joining months through data analysis and visualization.
 
-🎓 I am a BBA student at **Bhawanipur Global Campus, Kolkata**, with a strong interest in business, technology, and data analytics.
+## 🎯 Objectives
+- Clean and prepare employee datasets.
+- Handle missing values using mean, median, and mode.
+- Identify employees earning above the median salary.
+- Calculate annual salaries.
+- Analyze salary and performance based on education and joining month.
+- Visualize employee data using different graphs.
 
-💻 I enjoy exploring programming, learning new technologies, and developing my technical and analytical skills.
-
-### 🚀 About Me
-- 🎓 Pursuing BBA
-- 🐍 Learning Python Programming
-- 📊 Interested in Business Analytics and Data Analysis
-- 💡 Passionate about technology and problem-solving
-- 🌱 Always eager to learn and grow professionally
-
-### 🛠️ Skills & Interests
+## 🛠️ Technologies Used
 - Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 - Microsoft Excel
-- Data Analysis
-- Business Analytics
-- Problem Solving
+- Jupyter Notebook / Google Colab
 
-### 🎯 My Goal
-To develop my knowledge of business and technology and grow into a skilled Business Analyst in the corporate world.
+## 📈 Analysis Performed
+- Data Cleaning and Missing Value Treatment
+- Duplicate Data Checking
+- High Salary Employee Filtering
+- Annual Salary Calculation
+- Average Salary by Education
+- Median Performance Score by Joining Month
+- Monthly Salary vs Age (Scatter Plot)
+- Monthly Salary Distribution (Histogram)
+- Average Age by Education (Bar Plot)
 
-### 📫 Connect With Me
-- **Email:** luckybasu29@gmail.com
+## 📂 Dataset Information
+The dataset contains employee information such as:
+- Employee ID
+- Joining Month
+- Work Mode
+- Education
+- Job Level
+- Monthly Salary
+- Performance Score
+- Age
+
+## 💡 Project Outcome
+This project helped in understanding employee data, identifying salary patterns, comparing performance scores, and presenting meaningful insights through data visualization.
+
+## 👨‍💻 Created By
+**Lucky Basu**
+
+BBA Student | Bhawanipur Global Campus, Kolkata
+
+📧 Email: luckybasu29@gmail.com
 
 ---
+⭐ Thank you for visiting my project!
 
-⭐ *"Every line of code is a step towards learning something new."*
